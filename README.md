@@ -1,4 +1,4 @@
-# ⚫🙤 :crown: 🙤 Gerardo Crespo (CREZSPO) 🙦 :crown: 🙦⚫ 
+# ⚫🙤 🙤 Gerardo Crespo (CREZSPO) 🙦 🙦⚫ 
 
 **`I am an Actuary (Interested in Statistics, Mathematics and Programming)`**
 
